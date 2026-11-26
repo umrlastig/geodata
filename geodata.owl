@@ -567,7 +567,7 @@
     <!-- http://purl.org/www.umr-lastig.fr/geodata#Data -->
 
     <owl:Class rdf:about="http://purl.org/www.umr-lastig.fr/geodata#Data">
-        <rdfs:comment xml:lang="en">Any data</rdfs:comment>
+        <rdfs:comment xml:lang="en">Any data, not necessarily a dataset.</rdfs:comment>
         <rdfs:label xml:lang="en">Data</rdfs:label>
     </owl:Class>
     
