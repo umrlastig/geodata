@@ -350,7 +350,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Any data"
+    "@value" : "Any data, not necessarily a dataset."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -744,6 +744,18 @@
     "@value" : "Géodata Paris"
   } ]
 }, {
+  "@id" : "http://purl.org/www.umr-lastig.fr/geodata#hasConcept",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "is used to connect a digital asset with one or more types of the things this asset represents, for example a road datasets hasConcept road that can be defined as an instance of Skos:concept."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/ns/dcat#Resource"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
   "@id" : "http://purl.org/www.umr-lastig.fr/geodata#hasMethodOfInstruction",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
@@ -764,6 +776,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://purl.org/www.umr-lastig.fr/geodata#UserFeedback"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://purl.org/www.umr-lastig.fr/geodata#target"
   } ]
 }, {
   "@id" : "http://purl.org/www.umr-lastig.fr/geodata#has_member",
@@ -885,9 +900,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/ns/dcat#Resource"
-  } ],
-  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
-    "@id" : "http://purl.org/www.umr-lastig.fr/geodata#hasUserFeedback"
   } ]
 }, {
   "@id" : "http://purl.org/www.umr-lastig.fr/geodata#typeOfProvidedFeatures",

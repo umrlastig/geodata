@@ -256,6 +256,13 @@ xsd:date rdf:type rdfs:Datatype .
            rdfs:label "annotates"@en .
 
 
+###  http://purl.org/www.umr-lastig.fr/geodata#hasConcept
+:hasConcept rdf:type owl:ObjectProperty ;
+            rdfs:domain <http://www.w3.org/ns/dcat#Resource> ;
+            rdfs:range owl:Thing ;
+            rdfs:comment "is used to connect a digital asset with one or more types of the things this asset represents, for example a road datasets hasConcept road that can be defined as an instance of Skos:concept." .
+
+
 ###  http://purl.org/www.umr-lastig.fr/geodata#hasMethodOfInstruction
 :hasMethodOfInstruction rdf:type owl:ObjectProperty ;
                         rdfs:domain :Collection ;
@@ -264,6 +271,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  http://purl.org/www.umr-lastig.fr/geodata#hasUserFeedback
 :hasUserFeedback rdf:type owl:ObjectProperty ;
+                 owl:inverseOf :target ;
                  rdfs:domain <http://www.w3.org/ns/dcat#Resource> ;
                  rdfs:range :UserFeedback ;
                  rdfs:comment "hasUserFeedback"@en .
@@ -290,7 +298,6 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  http://purl.org/www.umr-lastig.fr/geodata#target
 :target rdf:type owl:ObjectProperty ;
-        owl:inverseOf :hasUserFeedback ;
         rdfs:domain :UserFeedback ;
         rdfs:range <http://www.w3.org/ns/dcat#Resource> ;
         rdfs:comment "target"@en .
@@ -357,7 +364,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  http://purl.org/www.umr-lastig.fr/geodata#Data
 :Data rdf:type owl:Class ;
-      rdfs:comment "Any data"@en ;
+      rdfs:comment "Any data, not necessarily a dataset."@en ;
       rdfs:label "Data"@en .
 
 

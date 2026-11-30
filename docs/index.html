@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"http://www.umr-lastig.fr/geodata#","image":"http://vowl.visualdataweb.org/webvowl/#iri=http://www.umr-lastig.fr/geodata#","name":"Ontology of Geospatial Datasets for Open Science", "headline":"Document describing the ontology http://www.umr-lastig.fr/geodata#", "dateReleased":"Fri Aug 14 08:07:51 UTC 2026", "author":[{"@type":"Person","name":"Ana-Maria Raimond"},{"@type":"Person","name":"Benedicte Bucher"},{"@type":"Person","name":"Marie-Dominique Van Damme"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"http://www.umr-lastig.fr/geodata#","image":"http://vowl.visualdataweb.org/webvowl/#iri=http://www.umr-lastig.fr/geodata#","name":"Ontology of Geospatial Datasets for Open Science", "headline":"Document describing the ontology http://www.umr-lastig.fr/geodata#", "dateReleased":"Mon Nov 30 09:16:37 UTC 2026", "author":[{"@type":"Person","name":"Ana-Maria Raimond"},{"@type":"Person","name":"Benedicte Bucher"},{"@type":"Person","name":"Marie-Dominique Van Damme"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -192,6 +192,12 @@ This ontology has the following classes and properties.</span>
          title="http://purl.org/www.umr-lastig.fr/geodata#annotates">annotates</a>
    </li>
    <li>
+      <a href="#http://purl.org/www.umr-lastig.fr/geodata#hasConcept"
+         title="http://purl.org/www.umr-lastig.fr/geodata#hasConcept">
+         <span>has Concept</span>
+      </a>
+   </li>
+   <li>
       <a href="#http://purl.org/www.umr-lastig.fr/geodata#has_member"
          title="http://purl.org/www.umr-lastig.fr/geodata#has_member">
          <span>has member</span>
@@ -307,7 +313,8 @@ This ontology has the following classes and properties.</span>
          title="ttp://purl.org/www.umr-lastig.fr/geodata#KeymazaGPS">Keymaza GPS</a>
    </li>
    <li>
-      <a href="#http://purl.org/www.umr-lastig.fr/geodata#LASTIG" title="http://purl.org/www.umr-lastig.fr/geodata#LASTIG">LASTIG</a>
+      <a href="#http://purl.org/www.umr-lastig.fr/geodata#LASTIG"
+         title="http://purl.org/www.umr-lastig.fr/geodata#LASTIG">LASTIG</a>
    </li>
    <li>
       <a href="#ttp://purl.org/www.umr-lastig.fr/geodata#LeicaTS16"
@@ -507,7 +514,7 @@ This section provides details for each class and property defined by Ontology of
   <h3>Data<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/www.umr-lastig.fr/geodata#Data</p>
   <div class="comment">
-   <span class="markdown">Any data</span>
+   <span class="markdown">Any data, not necessarily a dataset.</span>
   </div>
  </div>
  <div class="entity" id="http://purl.org/www.umr-lastig.fr/geodata#DataClass">
@@ -761,6 +768,7 @@ This section provides details for each class and property defined by Ontology of
  <h3 id="properties" class="list">Object Properties</h3>
  <ul class="hlist">
   <li><a href="#http://purl.org/www.umr-lastig.fr/geodata#annotates" title="http://purl.org/www.umr-lastig.fr/geodata#annotates">annotates</a></li>
+  <li><a href="#http://purl.org/www.umr-lastig.fr/geodata#hasConcept" title="http://purl.org/www.umr-lastig.fr/geodata#hasConcept"> <span>has Concept</span> </a></li>
   <li><a href="#http://purl.org/www.umr-lastig.fr/geodata#has_member" title="http://purl.org/www.umr-lastig.fr/geodata#has_member"> <span>has member</span> </a></li>
   <li><a href="#http://purl.org/www.umr-lastig.fr/geodata#hasMethodOfInstruction" title="http://purl.org/www.umr-lastig.fr/geodata#hasMethodOfInstruction"> <span>has Method Of Instruction</span> </a></li>
   <li><a href="#http://purl.org/www.umr-lastig.fr/geodata#hasUserFeedback" title="http://purl.org/www.umr-lastig.fr/geodata#hasUserFeedback"> <span>has User Feedback</span> </a></li>
@@ -788,6 +796,29 @@ This section provides details for each class and property defined by Ontology of
     </dt>
     <dd>
      <a href="#http://www.w3.org/ns/dcat#Dataset" title="http://www.w3.org/ns/dcat#Dataset">Dataset</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="http://purl.org/www.umr-lastig.fr/geodata#hasConcept">
+  <h3>has Concept<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/www.umr-lastig.fr/geodata#hasConcept</p>
+  <div class="comment">
+   <span class="markdown">is used to connect a digital asset with one or more types of the things this asset represents, for example a road datasets hasConcept road that can be defined as an instance of Skos:concept.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/ns/dcat#Resource" target="_blank" title="http://www.w3.org/ns/dcat#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2002/07/owl#Thing" target="_blank" title="http://www.w3.org/2002/07/owl#Thing">Thing</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
