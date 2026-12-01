@@ -29,23 +29,8 @@
      xmlns:vocab="http://www.w3.org/1999/xhtml/vocab#"
      xmlns:schema="http://schema.org/"
      xmlns:schema1="https://schema.org/"
-     xmlns:Documents="https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Documents/"
-     xmlns:Locations="https://www.omg.org/spec/Commons/Locations/"
-     xmlns:Relations="https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/"
-     xmlns:Quantities="https://www.omg.org/spec/Commons/Quantities/"
-     xmlns:Classifiers="https://www.omg.org/spec/Commons/Classifiers/"
-     xmlns:Collections="https://www.omg.org/spec/Commons/Collections/"
-     xmlns:Identifiers="https://www.omg.org/spec/Commons/Identifiers/"
-     xmlns:Registration="https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Registration/"
-     xmlns:DatesAndTimes="https://www.omg.org/spec/Commons/DatesAndTimes/"
-     xmlns:CurrencyAmount="https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/"
-     xmlns:ProductsAndServices="https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/"
-     xmlns:FinancialProductsAndServices="https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/">
-    <owl:Ontology rdf:about="http://purl.org/www.umr-lastig.fr/geodata">
+         <owl:Ontology rdf:about="http://purl.org/www.umr-lastig.fr/geodata">
         <owl:imports rdf:resource="http://www.w3.org/ns/dcat3"/>
-        <owl:imports rdf:resource="http://www.w3.org/ns/prov#"/>
-        <owl:imports rdf:resource="http://www.w3.org/ns/sosa/"/>
-        <owl:imports rdf:resource="http://www.w3.org/ns/ssn/"/>
         <dc:creator>Ana-Maria Raimond</dc:creator>
         <dc:creator>Benedicte Bucher</dc:creator>
         <dc:creator>Marie-Dominique Van Damme</dc:creator>
@@ -53,7 +38,7 @@
         <terms:title xml:lang="en">Ontology of Geospatial Datasets for Open Science</terms:title>
         <vann:preferredNamespacePrefix>geodata</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:resource="http://www.umr-lastig.fr/geodata#"/>
-        <rdfs:comment>A knowledge graph, including a vocabulary and instances, that represents datasets, papers, storymaps, pedagogic material and processes, altogether referred to as catalogued resources, that need to be shared, discovered or reused in order to produce new knowledge or to produce pedagogic material to disseminate knowledge. The object property &quot;represents&quot; connects a catalogued resource with a concept. Specific concepts are introduced in projects that use Geodata to describe more precisely the knowledge at stake.</rdfs:comment>
+        <rdfs:comment xml:lang="en">An ontology that represents datasets, papers, storymaps, pedagogic material and processes that can be reused to produce new knowledge or to produce pedagogic material to disseminate knowledge. .</rdfs:comment>
     </owl:Ontology>
     
 
@@ -87,6 +72,24 @@
     
 
 
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
     <!-- http://purl.org/dc/terms/identifier -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/identifier"/>
@@ -105,6 +108,12 @@
     
 
 
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
     <!-- http://purl.org/dc/terms/provenance -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/provenance"/>
@@ -114,6 +123,12 @@
     <!-- http://purl.org/dc/terms/temporal -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/temporal"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
     
 
 
@@ -372,6 +387,12 @@
     <!-- http://xmlns.com/foaf/0.1/member -->
 
     <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/member"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/name -->
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/name"/>
     
 
 
@@ -4233,6 +4254,12 @@ This property can be used alongside the license property which indicates license
     
 
 
+    <!-- http://www.w3.org/ns/prov#actedOnBehalfOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/prov#actedOnBehalfOf"/>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -4773,6 +4800,12 @@ This property can be used alongside the license property which indicates license
     <owl:Class rdf:about="http://www.w3.org/ns/hydra/core#Error">
         <owl:equivalentClass rdf:resource="https://schema.org/Error"/>
     </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Activity -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Activity"/>
     
 
 
