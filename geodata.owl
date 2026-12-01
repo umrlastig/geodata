@@ -10,7 +10,6 @@
      xmlns:wot="http://xmlns.com/wot/0.1/"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:Debt="https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/"
      xmlns:Text="https://www.omg.org/spec/Commons/Text/"
      xmlns:adms="http://www.w3.org/ns/adms#"
      xmlns:bibo="http://purl.org/ontology/bibo/"
